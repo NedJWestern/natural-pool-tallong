@@ -24,11 +24,11 @@
      inkscape:deskcolor="#d1d1d1"
      inkscape:document-units="mm"
      showgrid="false"
-     inkscape:zoom="2.8284271"
-     inkscape:cx="434.69389"
-     inkscape:cy="643.82072"
-     inkscape:window-width="2560"
-     inkscape:window-height="1368"
+     inkscape:zoom="1.6616626"
+     inkscape:cx="340.32179"
+     inkscape:cy="584.35448"
+     inkscape:window-width="1920"
+     inkscape:window-height="1008"
      inkscape:window-x="0"
      inkscape:window-y="0"
      inkscape:window-maximized="1"
@@ -109,10 +109,10 @@
     <rect
        style="fill:#44aa00;stroke-width:0.264583"
        id="rect131-3"
-       width="56.596607"
-       height="113.76596"
-       x="77.40815"
-       y="103.55456" />
+       width="96.956406"
+       height="113.60127"
+       x="54.478695"
+       y="103.64008" />
     <rect
        style="fill:#225500;stroke-width:0.264583"
        id="rect131-3-6"
@@ -155,6 +155,13 @@
        y="104.13983" />
     <rect
        style="fill:#008080;stroke-width:0.264583"
+       id="rect131-7-3-5-3"
+       width="17.16382"
+       height="112.7635"
+       x="133.97076"
+       y="104.17848" />
+    <rect
+       style="fill:#008080;stroke-width:0.264583"
        id="rect131-7-3-5-6"
        width="12.617865"
        height="28.723919"
@@ -181,7 +188,7 @@
        style="white-space:pre;shape-inside:url(#rect698);display:inline;fill:#ffffff"><tspan
          x="214.50781"
          y="396.99272"
-         id="tspan1957">plants</tspan></text>
+         id="tspan332">plants</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.26458333,0,0,0.26458333,-19.920317,9.3508605)"
@@ -189,7 +196,7 @@
        style="white-space:pre;shape-inside:url(#rect698-3);display:inline;fill:#ffffff"><tspan
          x="214.50781"
          y="396.99272"
-         id="tspan1959">tree</tspan></text>
+         id="tspan334">tree</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.26458333,0,0,0.26458333,42.441076,17.308941)"
@@ -197,7 +204,7 @@
        style="white-space:pre;shape-inside:url(#rect698-9);display:inline;fill:#ffffff"><tspan
          x="214.50781"
          y="396.99272"
-         id="tspan1961">shallow</tspan></text>
+         id="tspan336">shallow</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.26458333,0,0,0.26458333,36.087078,2.4793601)"
@@ -205,7 +212,7 @@
        style="white-space:pre;shape-inside:url(#rect698-9-8);display:inline;fill:#ffffff"><tspan
          x="214.50781"
          y="396.99272"
-         id="tspan1963">entrance for kids</tspan></text>
+         id="tspan338">entrance for kids</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.26458333,0,0,0.26458333,45.393781,45.080697)"
@@ -213,7 +220,7 @@
        style="white-space:pre;shape-inside:url(#rect698-9-2);display:inline;fill:#ffffff"><tspan
          x="214.50781"
          y="396.99272"
-         id="tspan1965">deep</tspan></text>
+         id="tspan340">deep</tspan></text>
     <rect
        style="fill:#786721;stroke-width:0.264583"
        id="rect131-7"
@@ -228,7 +235,7 @@
        style="white-space:pre;shape-inside:url(#rect698-3-0);display:inline;fill:#ffffff"><tspan
          x="214.50781"
          y="396.99272"
-         id="tspan1967">dock</tspan></text>
+         id="tspan342">dock</tspan></text>
     <text
        xml:space="preserve"
        transform="matrix(0.26458333,0,0,0.26458333,6.1461692,24.41579)"
@@ -236,39 +243,7 @@
        style="white-space:pre;shape-inside:url(#rect698-3-0-6);display:inline;fill:#ffffff"><tspan
          x="214.50781"
          y="396.99272"
-         id="tspan1969">filter</tspan></text>
-    <rect
-       style="fill:#338000;stroke-width:0.264583"
-       id="rect131-22"
-       width="9.0111856"
-       height="51.131588"
-       x="124.869"
-       y="133.49957" />
-    <rect
-       style="fill:#225500;stroke-width:0.264583"
-       id="rect131-2"
-       width="4.1081095"
-       height="42.193558"
-       x="134.0649"
-       y="138.45714" />
-    <text
-       xml:space="preserve"
-       transform="matrix(0,-0.26458333,0.26458333,0,22.768998,226.98875)"
-       id="text696-1-7-9-9"
-       style="white-space:pre;shape-inside:url(#rect698-9-2-0-8);display:inline;fill:#ffffff"><tspan
-         x="214.50781"
-         y="396.99272"
-         id="tspan1971">seat</tspan></text>
-    <text
-       xml:space="preserve"
-       transform="matrix(0,-0.26458333,0.26458333,0,32.055987,220.16703)"
-       id="text696-1-7-9-2"
-       style="white-space:pre;shape-inside:url(#rect698-9-2-0-0);display:inline;fill:#ffffff"
-       inkscape:transform-center-x="0.37982178"
-       inkscape:transform-center-y="5.2895915"><tspan
-         x="214.50781"
-         y="396.99272"
-         id="tspan1973">drain</tspan></text>
+         id="tspan344">filter</tspan></text>
     <rect
        style="fill:#999999;stroke-width:0.264583"
        id="rect131-7-3-5-6-7"
@@ -283,24 +258,9 @@
        style="white-space:pre;shape-inside:url(#rect698-3-0-5);display:inline;fill:#ffffff"><tspan
          x="214.50781"
          y="396.99272"
-         id="tspan1975">rock </tspan><tspan
+         id="tspan346">rock </tspan><tspan
          x="214.50781"
          y="411.99272"
-         id="tspan1977">fountain</tspan></text>
-    <rect
-       style="fill:#999999;stroke-width:0.264583"
-       id="rect131"
-       width="4.3286505"
-       height="42.19561"
-       x="129.6676"
-       y="138.51558" />
-    <text
-       xml:space="preserve"
-       transform="matrix(0,-0.26458333,0.26458333,0,27.910611,227.92274)"
-       id="text696-1-7-9"
-       style="white-space:pre;shape-inside:url(#rect698-9-2-0);display:inline;fill:#ffffff"><tspan
-         x="214.50781"
-         y="396.99272"
-         id="tspan1979">spillway</tspan></text>
+         id="tspan348">fountain</tspan></text>
   </g>
 </svg>
