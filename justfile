@@ -22,7 +22,7 @@ deploy:
 
 # The Raspberry Pi that the littlegecko.party apps are moving to (see
 # docs/PI_MIGRATION.md in the little-gecko-party repo).
-pi := "ned@raspberrypi.local"
+pi := "ned@bluetongue.local"
 
 # Copy the page to the Pi, served at https://pi.littlegecko.party/natural-pool-tallong/
 #
