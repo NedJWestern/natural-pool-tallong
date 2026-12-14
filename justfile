@@ -19,3 +19,17 @@ deploy:
     mkdir -p /var/www/natural-pool-tallong
     cp index.html /var/www/natural-pool-tallong/
     cp -r src /var/www/natural-pool-tallong/
+
+# The Raspberry Pi that the littlegecko.party apps are moving to (see
+# docs/PI_MIGRATION.md in the little-gecko-party repo).
+pi := "ned@raspberrypi.local"
+
+# Copy the page to the Pi, served at https://pi.littlegecko.party/natural-pool-tallong/
+#
+# Unlike `deploy`, this runs from a dev machine, since the Pi has no GitHub
+# access. It copies the same files (index.html + src/) to
+# /var/www/natural-pool-tallong, which is owned by `ned` on the Pi, so no
+# root is needed.
+[doc("Copy the page to the Raspberry Pi (run from a dev machine)")]
+deploy-pi:
+    rsync -a --delete --include='/index.html' --include='/src/***' --exclude='*' ./ {{pi}}:/var/www/natural-pool-tallong/

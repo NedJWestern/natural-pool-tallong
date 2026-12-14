@@ -74,12 +74,14 @@ ssh bluering
 cd ~/repos/natural-pool-tallong && just deploy
 ```
 
-This copies `index.html` and `src/` to `/var/www/natural-pool-tallong`, which Caddy serves directly. The route itself lives in the `little-gecko-party` repo (`setup/Caddyfile`). The site is behind Cloudflare, which caches `.js` files, so a change to `src/` may need a Cloudflare cache purge before everyone sees it.
+This copies `index.html` and `src/` to `/var/www/natural-pool-tallong`, which Caddy serves directly.
+
+The apps are moving to a Raspberry Pi (see `docs/PI_MIGRATION.md` in the `little-gecko-party` repo). To copy the page there too, run `just deploy-pi` from a dev machine; it is then served at <https://pi.littlegecko.party/natural-pool-tallong/>. The route itself lives in the `little-gecko-party` repo (`setup/Caddyfile`). The site is behind Cloudflare, which caches `.js` files, so a change to `src/` may need a Cloudflare cache purge before everyone sees it.
 
 ### Files
 
 - `2d_top_view.svg` — the plan drawing (Inkscape)
-- `justfile` — `just deploy`, run on the droplet
+- `justfile` — `just deploy`, run on the droplet, and `just deploy-pi`, run from a dev machine
 - `index.html` — page shell and library imports (Three.js 0.160, lil-gui 0.19 from jsDelivr)
 - `src/config.js` — design parameters
 - `src/main.js` — scene construction, GUI and stats
