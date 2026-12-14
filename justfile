@@ -26,8 +26,8 @@ pi := "ned@raspberrypi.local"
 
 # Copy the page to the Pi, served at https://pi.littlegecko.party/natural-pool-tallong/
 #
-# Unlike `deploy`, this runs from a dev machine, since the Pi has no GitHub
-# access. It copies the same files (index.html + src/) to
+# Unlike `deploy`, this runs from a dev machine; the Pi has no checkout of
+# this repo. It copies the same files (index.html + src/) to
 # /var/www/natural-pool-tallong, which is owned by `ned` on the Pi, so no
 # root is needed.
 [doc("Copy the page to the Raspberry Pi (run from a dev machine)")]
