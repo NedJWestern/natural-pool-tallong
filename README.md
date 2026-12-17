@@ -76,7 +76,7 @@ cd ~/repos/natural-pool-tallong && just deploy
 
 This copies `index.html` and `src/` to `/var/www/natural-pool-tallong`, which Caddy serves directly.
 
-The apps are moving to a Raspberry Pi (see `docs/PI_MIGRATION.md` in the `little-gecko-party` repo). To copy the page there too, run `just deploy-pi` from a dev machine; it is then served at <https://pi.littlegecko.party/natural-pool-tallong/>. The route itself lives in the `little-gecko-party` repo (`setup/Caddyfile`). The site is behind Cloudflare, which caches `.js` files, so a change to `src/` may need a Cloudflare cache purge before everyone sees it.
+Since 2026-12-17 littlegecko.party is served by a Raspberry Pi (see `docs/PI_MIGRATION.md` in the `little-gecko-party` repo), so the live page is the Pi's copy: deploy it with `just deploy-pi` from a dev machine. `just deploy` still updates the VPS, which is kept as a fallback. The route itself lives in the `little-gecko-party` repo (`setup/Caddyfile`). The site is behind Cloudflare, which caches `.js` files, so a change to `src/` may need a Cloudflare cache purge before everyone sees it.
 
 ### Files
 

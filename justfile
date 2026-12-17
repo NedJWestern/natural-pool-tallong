@@ -24,7 +24,7 @@ deploy:
 # docs/PI_MIGRATION.md in the little-gecko-party repo).
 pi := "ned@bluetongue.local"
 
-# Copy the page to the Pi, served at https://pi.littlegecko.party/natural-pool-tallong/
+# Copy the page to the Pi, which serves https://littlegecko.party/natural-pool-tallong/
 #
 # Unlike `deploy`, this runs from a dev machine; the Pi has no checkout of
 # this repo. It copies the same files (index.html + src/) to
